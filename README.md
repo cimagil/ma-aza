@@ -1,0 +1,2 @@
+# ma-aza
+mağaza sayfası
